@@ -1,0 +1,6 @@
+{
+  "name": "BLEZ — Original Product Brand",
+  "description": "Premium modern Bangladeshi digital brand & e-commerce platform featuring original BLEZ products, launch system, bKash & Nagad payments, inventory management, and 3D visualizer in BDT (৳).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
